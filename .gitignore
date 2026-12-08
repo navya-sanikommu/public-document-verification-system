@@ -1,0 +1,29 @@
+# Compiled executable files
+*.exe
+*.out
+*.o
+
+# Debug files
+*.log
+*.tmp
+
+# IDE and editor files
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporary files
+*.bak
+*.swp
+*~
+
+# Environment and secret files
+.env
+.env.*
+
+# Do not upload accidental duplicate source files
+mongoose.c.c
