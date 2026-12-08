@@ -162,13 +162,9 @@ The `screenshots/` folder contains visual demonstrations of the application's ma
 | Screenshot | Description |
 |---|---|
 | `login.png` | User login interface |
-| `registration.png` | User registration interface |
-| `user-dashboard.png` | User dashboard |
+| `dashboard.png` | User dashboard |
 | `new-application.png` | New document verification application form |
-| `application-list.png` | List of submitted applications |
-| `application-details.png` | Individual application information |
-| `status-timeline.png` | Application status tracking |
-| `officer-dashboard.png` | Officer dashboard |
+| `applications.png` | List of submitted applications |
 | `officer-review.png` | Application review and status update interface |
 
 ## 📚 Project Documentation
